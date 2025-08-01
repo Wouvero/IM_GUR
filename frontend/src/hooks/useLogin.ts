@@ -24,7 +24,7 @@ const useLogin = () => {
         let isValid = true;
 
         if (!username.trim()) {
-            errors.username = "Email or username is required.";
+            errors.username = "Email is required.";
             isValid = false;
         } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(username)) {
             errors.username = "Enter a valid email address.";
