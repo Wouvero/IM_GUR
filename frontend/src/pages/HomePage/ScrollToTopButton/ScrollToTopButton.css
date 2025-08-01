@@ -1,0 +1,53 @@
+
+.scroll-btn-wrapper {
+    position: fixed;
+    bottom: 21px;
+    right: 21px;
+    z-index: 50;
+}
+
+.scroll-btn {
+    display: flex;
+    align-items: center;
+    height: 40px;
+    width: 40px;
+    background-color: #464b57;
+    color: white;
+    border-radius: 3px;
+    box-shadow: 0 6px 10px 0 rgba(27,28,30,.31);
+    overflow: hidden;
+    cursor: pointer;
+
+    transition: width 0.3s ease-in-out;
+}
+
+.scroll-btn:hover {
+    width: 136px;
+}
+
+.scroll-btn-content {
+    display: flex;
+    align-items: center;
+}
+
+.scroll-icon-wrapper {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.scroll-btn-text {
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+    opacity: 0;
+
+
+    transition: opacity 0.3s ease-in-out;
+}
+
+.scroll-btn:hover .scroll-btn-text {
+    opacity: 1;
+}
