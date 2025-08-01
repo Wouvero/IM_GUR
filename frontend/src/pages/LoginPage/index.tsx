@@ -15,7 +15,7 @@ function LoginPage() {
                         <input
                             type="text"
                             name="username"
-                            placeholder="Username or Email"
+                            placeholder="Email"
                             value={username}
                             maxLength={255}
                             onChange={e => setUsername(e.target.value)}

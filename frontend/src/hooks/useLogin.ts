@@ -12,8 +12,8 @@ const useLogin = () => {
     const location= useLocation()
     const from = location.state?.from?.pathname || "/"
 
-    const [username, setUsername] = useState<string>("patrikdrab75@gmail.com")
-    const [password, setPassword] = useState<string>("112358")
+    const [username, setUsername] = useState<string>("")
+    const [password, setPassword] = useState<string>("")
 
     const [errorMsg, setErrorMsg] = useState<string | null>(null);
     const [formErrors, setFormErrors] = useState({ username: "", password: "" });
